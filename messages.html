@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="messages-section">
+    <h2 class="section-title">Messages</h2>
+    <div class="section-content">
+        <table class="messages-table">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Message</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+
+            {% for m in messages %}
+            <tr>
+                <td>{{ m.id }}</td>
+                <td>{{ m.name }}</td>
+                <td>{{ m.phone }}</td>
+                <td>{{ m.message }}</td>
+                <td>{{ m.status }}</td>
+                
+                <td>
+                    {% if m.status == 'New' %}
+                    <a href="/read/{{ m.id }}" class="action-link">Mark as read</a>
+                    {% endif %}
+                    <a href="/delete/{{ m.id }}" class="action-link"
+                       onclick="return confirm('Delete this message?')">Delete</a>
+                </td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="6" class="empty-text">No messages yet.</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</section>
+{% endblock %}

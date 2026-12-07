@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="contact-section">
+    <h2 class="section-title">Contact Us</h2>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+        <div class="flash-wrapper">
+            {% for message in messages %}
+                <p class="flash-message">{{ message }}</p>
+            {% endfor %}
+        </div>
+        {% endif %}
+    {% endwith %}
+
+    <div class="section-content">
+        <ul class="contact-info-list">
+            <li class="contact-info">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <p>123 Campsite Avenue, Wilderness, CA 98765</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-regular fa-envelope"></i>
+                <p>info@coffeeshopwbsite.com</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-solid fa-phone"></i>
+                <p>(123) 456-78909</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Monday - friday: 9:00 AM - 5:00 PM</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Saturday: 10:00 AM - 3:00 PM</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-regular fa-clock"></i>
+                <p>Sunday: closed</p>
+            </li>
+            <li class="contact-info">
+                <i class="fa-solid fa-globe"></i>
+                <p>www.coffeeshopwebsite.com</p>
+            </li>
+        </ul>
+
+        <form action="/contact" method="POST" class="contact-form">
+            <input type="text" name="name" placeholder="Your Name" class="form-input" required>
+            <input type="tel" name="phone" placeholder="Your Phone Number" class="form-input" required>
+            <textarea name="message" placeholder="Your message" class="form-input" required></textarea>
+            <button type="submit" class="submit-button">Submit</button>
+        </form>
+    </div>
+</section>
+
+<!--footer section-->
+<footer class="footer-section">
+    <div class="section-content">
+        <p class="copyright-text">&copy; 2024 Coffee Shop</p>
+        <div class="social-link-list">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <p class="policy-text">
+            <a href="#" class="policy-link">Privacy Policy</a>
+            <span class="separator">•</span>
+            <a href="#" class="policy-link">Refund Policy</a>
+        </p>
+    </div>
+</footer>
+{% endblock %}

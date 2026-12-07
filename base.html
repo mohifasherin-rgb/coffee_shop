@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>☕Coffee Website</title>
+<!--linking font awesome for icons-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+<!--linking swiper css-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+    <nav class="navbar section-content">
+        <a href="/" class="nav-logo">
+            <h2 class="logo-text"> ☕Coffee </h2>
+        </a>
+        <div class="item">
+            <a href="/" class="link">Home</a>
+            <a href="/about" class="link">About</a>
+            <a href="/menu" class="link">Menu</a>
+            <a href="/testimonials" class="link">Testimonials</a>
+            <a href="/gallery" class="link">Gallery</a>
+            <a href="/contact" class="link">Contact</a>
+            <a href="/messages" class="link">Messages</a>
+        </div>
+    </nav>
+</header>
+
+{% block content %}{% endblock %}
+
+<!--Linking swiper script-->
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<!--Linking custom script-->
+<script src="/static/script.js"></script>
+</body>
+</html>

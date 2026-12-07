@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials-section">
+    <h2 class="section-title">Testimonials</h2>
+    <div class="section-content swiper">
+        <div class="slider-wrapper">
+            <ul class="testimonials-list swiper-wrapper">
+                <li class="testimonials swiper-slide">
+                    <img src="/static/images/user-1.jpg" alt="user" class="user-image">
+                    <h3 class="name">Sarah Johnson</h3>
+                    <i class="feedback">"Loved the french roast.Perfectly balanced and rich.Will order again!"</i>
+                </li>
+                <li class="testimonials swiper-slide">
+                    <img src="/static/images/user-2.jpg" alt="user" class="user-image">
+                    <h3 class="name">James Wilson</h3>
+                    <i class="feedback">"Great espresso blend! Smooth and bold flavor.Fast shipping too!"</i>
+                </li>
+                <li class="testimonials swiper-slide">
+                    <img src="/static/images/user-3.jpg" alt="user" class="user-image">
+                    <h3 class="name">Michael Brown</h3>
+                    <i class="feedback">"Fantastic mocha flavor.Fresh and aromatic.Quick shipping!"</i>
+                </li>
+                <li class="testimonials swiper-slide">
+                    <img src="/static/images/user-4.jpg" alt="user" class="user-image">
+                    <h3 class="name">Emily Harris</h3>
+                    <i class="feedback">"Excellent quality! Fresh beans and quick delivery.Highly recommend."</i>
+                </li>
+                <li class="testimonials swiper-slide">
+                    <img src="/static/images/user-5.jpg" alt="user" class="user-image">
+                    <h3 class="name">Anthony Thompson</h3>
+                    <i class="feedback">"Best decaf I've tried! Smooth and flavorful. Arrived promptly."</i>
+                </li>
+            </ul>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-slide-button swiper-button-prev"></div>
+            <div class="swiper-slide-button swiper-button-next"></div>
+        </div>
+    </div>
+</section>
+{% endblock %}
